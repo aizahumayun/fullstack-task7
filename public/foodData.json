@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "imgSrc": "src/assets/kfc1.png",
+    "title": "Value Bucket",
+    "description": "Enjoy our signature fried chicken. Delicious & crispy...",
+    "price": 2050
+  },
+  {
+    "id": 2,
+    "imgSrc": "src/assets/kfc2.png",
+    "title": "Family Festival 3",
+    "description": "An ultimate meal for the fam. It includes 4 Zinger burgers + 4...",
+    "price": 2590
+  },
+  {
+    "id": 3,
+    "imgSrc": "src/assets/kfc3.png",
+    "title": "Xtreme Duo Box",
+    "description": "The irresistible combo of 2 Signature Zingers + 2 pcs Hot &...",
+    "price": 1560
+  }
+]

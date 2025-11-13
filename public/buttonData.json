@@ -1,0 +1,11 @@
+[
+  { "id": 1, "btnText": "Popular!" },
+  { "id": 2, "btnText": "Combo Box" },
+  { "id": 3, "btnText": "Crazy Doubles" },
+  { "id": 4, "btnText": "Family Deals | Kids Meal" },
+  { "id": 5, "btnText": "Starters" },
+  { "id": 6, "btnText": "Pizza Flavors" },
+  { "id": 7, "btnText": "Pasta | Sandwich | Calzone" },
+  { "id": 8, "btnText": "Desserts" },
+  { "id": 9, "btnText": "Beverages & Extras" }
+]
